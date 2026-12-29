@@ -1,14 +1,44 @@
 # Hall Effect 60% Keyboard
 
-A custom 60% keyboard project utilizing Hall Effect sensors for actuation.
+This custom 60% keyboard is based on the HE60 design. The schematic includes 68 Hall sensors, nine analog multiplexers and 68 RGB LEDs.
 
-## Inspiration
-This project is based on the **HE60** keyboard. 
-[Link to HE60 GitHub Repository](https://github.com/search?q=HE60+keyboard) (Placeholder - will update with exact link).
+Open [HallEffect60.kicad_pro](HallEffect60.kicad_pro) in KiCad with the `lib` folder alongside it. The PCB layout is still in progress.
 
-## Status
-- Schematic: Completed
-- PCB: In Progress (Currently based on HE60)
+[View schematic (PDF)](schematics/HallEffect60.pdf) ? [View schematic (SVG)](schematics/HallEffect60.svg)
 
-## Documentation
-- Schematic images can be found in the `/schematics` folder.
+## Bill of materials (BOM)
+
+KiCad lists 469 components for one board, excluding parts marked do not populate or excluded from the BOM. The [CSV](HallEffect60-BOM.csv) includes every reference and full footprint name. Check the LCSC codes from the schematic before ordering.
+
+| Qty | Part or value | Footprint | References | LCSC |
+|---:|---|---|---|---|
+| 9 | SN74LV4051APWR | `TSSOP-16_4.4x5mm_P0.65mm` | AM1-AM9 | C7793 |
+| 154 | 100nF | `C_0402` | [See CSV](HallEffect60-BOM.csv) | C1525 |
+| 68 | 4.7nF | `C_0402` | [See CSV](HallEffect60-BOM.csv) | C1538 |
+| 1 | 47uF | `C_1206_3216Metric` | C207 | C92821 |
+| 3 | 2.2uF | `C_0603_1608Metric` | C217, C222, C223 | C23630 |
+| 1 | 1nF | `C_0402` | C219 | C1523 |
+| 2 | 30pF | `C_0603_1608Metric` | C220, C221 | C1658 |
+| 1 | 10uF | `C_0805_2012Metric` | C227 | C15850 |
+| 1 | 1uF | `C_0603_1608Metric` | C232 | C15849 |
+| 68 | SK6812MINI-E | `LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount` | D1-D68 | C5149201 |
+| 1 | BSMD0805-050-24V | `Fuse_0805_2012Metric` | F1 | C910822 |
+| 68 | DRV5055A3QDBZR | `SOT-23-3` | HE1-HE68 | C266128 |
+| 1 | JST_SH | `JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | J1 | C160404 |
+| 1 | TYPE-C-31-M-12 | `USB_C_Receptacle_HRO_TYPE-C-31-M-12` | J3 | C165948 |
+| 68 | 100R | `R_0402` | R1-R68 | C25076 |
+| 1 | 470R | `R_0402` | R69 | C25117 |
+| 4 | 10k | `R_0402` | R70, R72-R74 | C25744 |
+| 1 | 200k | `R_0402` | R71 | C25764 |
+| 2 | 12kR | `R_0402` | R75, R76 | C25752 |
+| 2 | 5.1kR | `R_0402` | R77, R78 | C25905 |
+| 1 | 0 | `R_0603_1608Metric` | R79 | C21189 |
+| 2 | 0 | `R_0402` | R80, R81 | C17168 |
+| 2 | TS-1187A-B-A-B | `SW_Push_1P1T_XKB_TS-1187A` | SW1, SW2 | C318884 |
+| 1 | SN74AHCT1G125DBVR | `SOT-23-5` | U1 | C7484 |
+| 1 | TPS2553DBVR | `SOT-23-6` | U2 | C55266 |
+| 1 | TPS22918DBVR | `SOT-23-6` | U3 | C131941 |
+| 1 | TLV75733PDRVR | `WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias` | U4 | C2868428 |
+| 1 | AT32F405RCT7-7 | `LQFP-64_7x7mm_P0.4mm` | U5 | C19674180 |
+| 1 | USBLC6-2SC6 | `SOT-23-6` | U6 | - |
+| 1 | X322512MSB4SI | `Crystal_SMD_3225-4Pin_3.2x2.5mm` | Y1 | C9002 |
