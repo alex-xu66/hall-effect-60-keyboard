@@ -1,6 +1,18 @@
 # Hall Effect 60% Keyboard
 
-This custom 60% keyboard is based on the HE60 design. The schematic includes 68 Hall sensors, nine analog multiplexers and 68 RGB LEDs.
+A 60% Hall effect keyboard with analog key sensing and per-key RGB lighting.
+
+## Design credit and relationship to HE60
+
+HallEffect60 is a **direct adaptation of the original HE60 keyboard**. The HE60 designers deserve credit for the underlying circuit design. This project started from the HE60 KiCad files and still follows them closely.
+
+- **Key sensing** ? The schematic retains 68 DRV5055A3QDBZR Hall sensors and nine SN74LV4051APWR analog multiplexers. The multiplexers let the controller read groups of sensors through shared analog inputs.
+- **Controller and lighting** ? The design retains the AT32F405RCT7-7 microcontroller and 68 SK6812MINI-E RGB LEDs.
+- **Board layout** ? The [HE60 files in the first commit](https://github.com/alex-xu66/hall-effect-60-keyboard/tree/502513af79abdf225d074da1b992247482797aec/temp_extract/AlexeditHE60) include the starting PCB layout. That historical board has not been checked against the current schematic.
+
+The HallEffect60 name, numbered schematic sections and bill of materials document this adaptation. The project rename and schematic annotations leave the electrical connections unchanged.
+
+## Project files
 
 Open [HallEffect60.kicad_pro](HallEffect60.kicad_pro) in KiCad with the `lib` folder alongside it. The PCB layout is still in progress.
 
