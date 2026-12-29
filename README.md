@@ -4,7 +4,7 @@ A 60% Hall effect keyboard with analog key sensing and per-key RGB lighting.
 
 ## Design credit and relationship to HE60
 
-HallEffect60 is a **direct adaptation of the original HE60 keyboard**. The HE60 designers deserve credit for the underlying circuit design. This project started from the HE60 KiCad files and still follows them closely.
+HallEffect60 is a **direct adaptation of [peppapighs’ original HE60 keyboard](https://github.com/peppapighs/HE60/tree/main)**. The HE60 designers deserve credit for the underlying circuit design. This project started from the HE60 KiCad files and still follows them closely.
 
 - **Key sensing** ? The schematic retains 68 DRV5055A3QDBZR Hall sensors and nine SN74LV4051APWR analog multiplexers. The multiplexers let the controller read groups of sensors through shared analog inputs.
 - **Controller and lighting** ? The design retains the AT32F405RCT7-7 microcontroller and 68 SK6812MINI-E RGB LEDs.
