@@ -1,22 +1,26 @@
 # Hall Effect 60% Keyboard
 
-A 60% Hall effect keyboard with analog key sensing and per-key RGB lighting.
+A 60% Hall effect keyboard with analog key sensing and per-key RGB lighting. **PCB layout in progress.**
+
+[Interactive demo](https://alex-xu66.github.io/#keyboard) · [Schematic](schematics/HallEffect60.pdf) · [Parts list](HallEffect60-BOM.csv)
 
 ## Design credit and relationship to HE60
 
 HallEffect60 is a **direct adaptation of [peppapighs’ original HE60 keyboard](https://github.com/peppapighs/HE60/tree/main)**. The HE60 designers deserve credit for the underlying circuit design. This project started from the HE60 KiCad files and still follows them closely.
 
-- **Key sensing** ? The schematic retains 68 DRV5055A3QDBZR Hall sensors and nine SN74LV4051APWR analog multiplexers. The multiplexers let the controller read groups of sensors through shared analog inputs.
-- **Controller and lighting** ? The design retains the AT32F405RCT7-7 microcontroller and 68 SK6812MINI-E RGB LEDs.
-- **Board layout** ? The [HE60 files in the first commit](https://github.com/alex-xu66/hall-effect-60-keyboard/tree/502513af79abdf225d074da1b992247482797aec/temp_extract/AlexeditHE60) include the starting PCB layout. That historical board has not been checked against the current schematic.
+- **Key sensing** — The schematic retains 68 DRV5055A3QDBZR Hall sensors and nine SN74LV4051APWR analog multiplexers. The multiplexers let the controller read groups of sensors through shared analog inputs.
+- **Controller and lighting** — The design retains the AT32F405RCT7-7 microcontroller and 68 SK6812MINI-E RGB LEDs.
+- **Board layout** — The [HE60 files in the first commit](https://github.com/alex-xu66/hall-effect-60-keyboard/tree/502513af79abdf225d074da1b992247482797aec/temp_extract/AlexeditHE60) include the starting PCB layout. That historical board has not been checked against the current schematic.
 
-The HallEffect60 name, numbered schematic sections and bill of materials document this adaptation. The project rename and schematic annotations leave the electrical connections unchanged.
+In December 2026, I renamed the KiCad project, organized the schematic into numbered sections and documented the bill of materials. The project rename and schematic annotations leave the electrical connections unchanged.
+
+[HE60’s original GPL-3.0 license](LICENSE) is included with this adaptation.
 
 ## Project files
 
 Open [HallEffect60.kicad_pro](HallEffect60.kicad_pro) in KiCad with the `lib` folder alongside it. The PCB layout is still in progress.
 
-[View schematic (PDF)](schematics/HallEffect60.pdf) ? [View schematic (SVG)](schematics/HallEffect60.svg)
+[View schematic (PDF)](schematics/HallEffect60.pdf) · [View schematic (SVG)](schematics/HallEffect60.svg)
 
 ## Bill of materials (BOM)
 
@@ -54,3 +58,4 @@ KiCad lists 469 components for one board, excluding parts marked do not populate
 | 1 | AT32F405RCT7-7 | `LQFP-64_7x7mm_P0.4mm` | U5 | C19674180 |
 | 1 | USBLC6-2SC6 | `SOT-23-6` | U6 | - |
 | 1 | X322512MSB4SI | `Crystal_SMD_3225-4Pin_3.2x2.5mm` | Y1 | C9002 |
+
